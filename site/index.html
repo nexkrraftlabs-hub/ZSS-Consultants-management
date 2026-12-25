@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZSS Consultants Management</title>
+<meta name="description" content="Demo of the ZSS Consultants office management system with sample data.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#123c3a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main id="login" hidden>
+  <div class="lbrand"><img src="icons/icon-192.png" alt="" width="56" height="56"><h1>The whole ZSS office, in one place</h1><p>Attendance, clients, tasks, documents, chat and billing, connected to each other.</p><p class="small">Demo with sample people and clients. Your changes stay in this browser.</p></div>
+  <div class="lroles"><h2>Choose a role to enter</h2><div id="roles"></div></div>
+</main>
+<div id="app" hidden>
+  <aside id="side"><a class="brand" href="#/"><img src="icons/icon-192.png" alt="" width="34" height="34"><span>ZSS Consultants<small>Management</small></span></a><nav id="nav" aria-label="Main"></nav></aside>
+  <div id="shade"></div>
+  <div id="main">
+    <header id="top">
+      <button type="button" class="ib d-lg-none" data-act="menu" aria-label="Open menu"><i class="bi bi-list"></i></button>
+      <div id="searchwrap"><i class="bi bi-search"></i><input id="q" type="search" placeholder="Search" aria-label="Search clients, tasks, people and documents" autocomplete="off"><div id="results" hidden></div></div>
+      <span class="demo">Demo data</span>
+      <button type="button" class="ib" id="bell" data-act="bell"></button>
+      <div class="dropdown"><button type="button" id="mename" data-bs-toggle="dropdown" aria-expanded="false"></button><ul class="dropdown-menu dropdown-menu-end"><li><button class="dropdown-item" data-act="switch">Switch role</button></li><li><button class="dropdown-item" data-act="reset">Reset demo data</button></li><li><button class="dropdown-item" data-act="logout">Log out</button></li></ul></div>
+    </header>
+    <main id="page"></main>
+  </div>
+  <nav id="bnav" aria-label="Quick"></nav>
+</div>
+<div class="modal" id="modal" tabindex="-1" aria-labelledby="mtitle"><div class="modal-dialog" id="mdlg"><div class="modal-content"><div class="modal-header"><h2 class="modal-title" id="mtitle"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="mbody"></div><div class="modal-footer" id="mfoot"></div></div></div></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript>This demo needs JavaScript.</noscript>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script><script src="js/core.js"></script><script src="js/work.js"></script><script src="js/office.js"></script>
+</body>
+</html>
